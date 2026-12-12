@@ -60,7 +60,7 @@ Each look has its own settings in the **Filter Lab**, such as colour strength, g
 | Platform | Status |
 |---|---|
 | Android | APK in [Releases](../../releases/latest) |
-| iPhone | Coming to the App Store |
+| iPhone (App Store) | Planned |
 | Google Play | Planned |
 
 **Installing the APK:**
