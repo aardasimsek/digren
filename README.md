@@ -1,6 +1,9 @@
-# digren
+<p align="center">
+<img src="banner.png" alt="digren: a retro camera app">
+</p>
 
-**A retro camera for iPhone and Android.** Early-2000s digital compacts, expired film and analog prints, with an orange LCD date stamp burnt into every frame.
+
+**A retro camera app.** Early-2000s digital compacts, expired film and analog prints, with an orange LCD date stamp burnt into every frame.
 
 *digren = digital + gren (Turkish for film grain)*
 
