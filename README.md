@@ -12,7 +12,7 @@
 
 <!-- VIDEO: put the cursor on the empty line below, then drop digren-1.3.0-promo.mp4 here -->
 
-
+https://github.com/user-attachments/assets/497410ad-100a-43b4-929a-22fa5ffc79c1
 
 <!-- VIDEO END -->
 
