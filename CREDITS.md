@@ -1,6 +1,6 @@
 # Photo credits
 
-These photos appear on this page, in the 1.3.0 video, in the screenshots and in the app's sample pictures. They are shared on Flickr under the [Creative Commons Attribution 2.0 licence](https://creativecommons.org/licenses/by/2.0/). They were cropped, resized and developed with digren's looks; some carry the app's date stamp. The photographers have no connection with digren and do not endorse it.
+These photos appear on this page, in the screenshots, in the app's sample pictures and in the 1.3.0 video. They are shared on Flickr under the [Creative Commons Attribution 2.0 licence](https://creativecommons.org/licenses/by/2.0/). They were cropped, resized and developed with digren's looks; some carry the app's date stamp. The photographers have no connection with digren and do not endorse it.
 
 | Photo | Photographer |
 |---|---|
@@ -27,7 +27,14 @@ These photos appear on this page, in the 1.3.0 video, in the screenshots and in 
 | [Lago de Mercurio 水銀 琵琶湖　Mercury Lake](https://www.flickr.com/photos/jesgf/3548804243) | Susonauta |
 | [P1000291.JPG](https://www.flickr.com/photos/haramizu3/4935174320) | Shinichi Haramizu |
 | [DSC_0605](https://www.flickr.com/photos/randalfino/10519247434) | Randalfino |
+| [DC rush hour during hurricane sandy](https://www.flickr.com/photos/lynnmarie/8136954812) | Lynn F |
+| [Chiesa S. Filippo](https://www.flickr.com/photos/duhangst/3086507995) | Du Hangst |
+| [Tower Theater in Bend, Oregon](https://www.flickr.com/photos/36244797@N00/2761141077) | Matthew Hickey |
+| [Old Town](https://www.flickr.com/photos/themeparkmom/4163054992) | Leigh Caldwell |
+| [Night Eatery in Omoide Yokocho, Shinjuku](https://www.flickr.com/photos/skellysf/11920584084) | Stephen Kelly |
+
+The night picture at the top of the page was developed with the same film at a larger size than the app's own photos, so that you can zoom in.
 
 The app lists the photos of its own samples in Settings, under the version number.
 
-The sounds in the video are the app's own shutter sounds. The soft bass and the ambient tones were made for this video.
+The sounds in the 1.3.0 video are the app's own shutter sounds. The soft bass and the ambient tones were made for it.

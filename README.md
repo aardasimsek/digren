@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="digren: a digital camera that feels like film. Six film boxes, one for each look.">
+  <img src="banner.png" alt="digren: a digital camera that feels like film. Seven film boxes, one for each look.">
 </p>
 
 **A retro camera app.** Early-2000s digital compacts, colour negative film and analog prints, with an orange LCD date stamp exposed into every frame.
@@ -10,42 +10,40 @@
   <a href="../../releases/latest"><b>Download for Android (APK)</b></a>
 </p>
 
-<!-- VIDEO: put the cursor on the empty line below, then drop digren-1.3.0-promo.mp4 here -->
+<p align="center">
+  <img src="screenshots/neon-halo.jpg" alt="The same night street twice: without film on the left, with Neon Halo on the right">
+</p>
 
-https://github.com/user-attachments/assets/497410ad-100a-43b4-929a-22fa5ffc79c1
+## New in 1.4
 
-<!-- VIDEO END -->
-
-## New in 1.3
-
-- **Film boxes.** Every look is a film box now. Swipe along the shelf in the Filter Lab, and turn the box over to find its settings.
-- **See before you set.** Each setting shows its steps on a real photo, so you know what "more grain" means before you choose it.
-- **Retuned colours.** All six looks have new, better balanced colours.
-- **One tap controls.** Flash, timer and aspect ratio move to the next value with a tap.
-- **A gallery with days.** Photos are grouped by day, a date wheel takes you back in time, and you choose two to five columns.
-- **Calmer motion.** Every animation follows your finger and settles gently.
+- **Neon Halo.** A film for the night. Street lamps and signs get a soft red halo, and the glow steps back in daylight.
+- **Recently deleted.** A deleted photo waits for 30 days, so you can bring it back.
+- **A day ruler in the gallery.** Slide along the days to travel back, and see 2, 3, 5 or 10 photos in a row.
+- **A new editor.** One needle sets every adjustment. To crop, just draw around the part you want to keep.
+- **Digren test card.** See how each film treats the same colours, or [print the card](../../releases/latest) and photograph it yourself.
+- **Your camera's plate.** A small metal plate in Settings carries your name and the day of your first frame.
 
 The full list is in the [changelog](CHANGELOG.md).
 
 <table align="center">
   <tr>
-    <td align="center"><img src="screenshots/loop-lab.webp" width="260" alt="Choosing a film box and its colour strength"></td>
-    <td align="center"><img src="screenshots/loop-tools.webp" width="260" alt="Changing the aspect ratio, then a three second timer"></td>
-    <td align="center"><img src="screenshots/loop-gallery.webp" width="260" alt="Changing the columns and turning the date wheel in the gallery"></td>
+    <td align="center"><img src="screenshots/loop-night.webp" width="260" alt="Swiping to Neon Halo in the viewfinder and taking a photo"></td>
+    <td align="center"><img src="screenshots/loop-ruler.webp" width="260" alt="Sliding along the day ruler, then five and ten photos in a row"></td>
+    <td align="center"><img src="screenshots/loop-crop.webp" width="260" alt="Drawing around a car to crop the photo"></td>
   </tr>
   <tr>
-    <td align="center">Filter Lab</td>
-    <td align="center">Viewfinder</td>
-    <td align="center">Gallery</td>
+    <td align="center">Neon Halo</td>
+    <td align="center">Day ruler</td>
+    <td align="center">Draw to crop</td>
   </tr>
 </table>
 
 ## Looks
 
-Six looks, plus **No Filter** for a clean frame that keeps the stamp. This is the same photo in all six:
+Seven looks, plus **No Filter** for a clean frame that keeps the stamp. Here are six of them on the same photo, and Neon Halo at night:
 
 <p align="center">
-  <img src="screenshots/six-looks.jpg" alt="The same harbour photo in Blue Flash, Purple Analog, Honey Moss, Summer Melon, Push 1600 and Gallery Print">
+  <img src="screenshots/seven-looks.jpg" alt="The same harbour photo in Blue Flash, Purple Analog, Honey Moss, Summer Melon, Push 1600 and Gallery Print, and a neon sign in Neon Halo">
 </p>
 
 | Look | Feel |
@@ -54,22 +52,23 @@ Six looks, plus **No Filter** for a clean frame that keeps the stamp. This is th
 | **Purple Analog** | Violet shadows, light leaks, dust and scratches |
 | **Honey Moss** | Honey light, moss-green shadows |
 | **Summer Melon** | Watermelon red, warm summer light |
+| **Neon Halo** | Night film, cool shadows, red halos around lamps and neon |
 | **Push 1600** | Hard black and white, coarse grain |
 | **Gallery Print** | A slim matte, an inked line, aged paper |
 
-Each look has its own settings, such as colour strength, grain, light leaks, dust, vignette and paper age. Swipe the viewfinder sideways to change the look, with a live colour preview.
+Each look has its own settings, such as colour strength, grain, halo, light leaks, dust, vignette and paper age. Swipe the viewfinder sideways to change the look, with a live colour preview.
 
 ## Screens
 
 <p align="center">
   <img src="screenshots/camera.png" width="31%" alt="Viewfinder">
-  <img src="screenshots/filter-lab.png" width="31%" alt="Filter Lab">
-  <img src="screenshots/look-settings.png" width="31%" alt="Look settings with sample photos">
+  <img src="screenshots/filter-lab.png" width="31%" alt="Filter Lab with the Neon Halo box">
+  <img src="screenshots/photo.png" width="31%" alt="A night photo on the full screen">
 </p>
 <p align="center">
-  <img src="screenshots/gallery.png" width="31%" alt="Gallery">
-  <img src="screenshots/photo.png" width="31%" alt="A photo on the full screen">
+  <img src="screenshots/gallery.png" width="31%" alt="Gallery with the day ruler">
   <img src="screenshots/editor.png" width="31%" alt="Photo editor">
+  <img src="screenshots/test-card.png" width="31%" alt="Digren test card">
 </p>
 
 ## Features
@@ -87,12 +86,14 @@ Each look has its own settings, such as colour strength, grain, light leaks, dus
   - shoot with the volume buttons
   - seven shutter sounds
 - **Gallery:**
-  - days, a date wheel and two to five columns
+  - days, a day ruler, and 2, 3, 5 or 10 photos in a row
   - favourites, and a filter for each look
   - "on this day" memories
-  - a photo editor with undo
+  - recently deleted photos, kept for 30 days
+  - a photo editor with undo, and crop by drawing
   - photo information
   - re-develop a photo from its original with another look
+- **Test card.** One card in every film, inside the app and as a PDF to print.
 - **Import.** Apply any look to up to 10 photos from your library at once.
 - **Home Screen widgets.**
 - **Turkish and English.**
@@ -115,7 +116,7 @@ Everything stays on your phone. No account, no ads, no analytics, and no interne
 
 ## Photo credits
 
-The photos on this page, in the video and in the app's samples come from Flickr photographers who share them under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). They were cropped and developed in digren. Every photographer is listed in [CREDITS.md](CREDITS.md).
+The photos on this page and in the app's samples come from Flickr photographers who share them under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). They were cropped and developed in digren. Every photographer is listed in [CREDITS.md](CREDITS.md).
 
 ## Feedback
 
@@ -123,4 +124,4 @@ Found a bug or have an idea? Open an [issue](../../issues).
 
 ---
 
-© 2026 Arda Şimşek. All rights reserved. The app's source code is not published in this repository.
+© 2026–2027 Arda Şimşek. All rights reserved. The app's source code is not published in this repository.
